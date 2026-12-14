@@ -2,7 +2,8 @@
 
 import os
 
-ENTRY = "At 1% I'm not dying, I'm rationing - and you just opened the camera."
+BEATS = ("At 1% I'm not dying, I'm rationing", "and you just opened the camera.")
+ENTRY = " - ".join(BEATS)
 
 
 def main() -> None:
